@@ -98,3 +98,6 @@ table { width: 100%; border-collapse: collapse; margin: 18px 0; font-size: 15px;
 th, td { text-align: left; padding: 11px 10px 11px 0; border-bottom: 1px solid var(--hairline); vertical-align: top; }
 th { font-size: 10px; letter-spacing: 2px; text-transform: uppercase; color: var(--gold); font-weight: 600; }
 td { color: var(--dim); }
+
+/* Dar telefonda uzun sunucu adları tabloyu sayfadan taşırmasın. */
+td { overflow-wrap: anywhere; }

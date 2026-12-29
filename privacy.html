@@ -12,11 +12,12 @@
 
   <p class="eyebrow">Kıble</p>
   <h1>Privacy Policy</h1>
-  <p class="meta">Effective: 23 December 2026</p>
+  <p class="meta">Effective: 29 December 2026</p>
 
   <p class="lede">
     Kıble asks for no account, and we put no advertising, analytics or tracking
-    software in it. Your prayer records and settings stay on your phone. Data leaves the device only
+    software in it. Your prayer records and settings stay on your phone and, if iCloud backup is on,
+    in your own iCloud account; we can see neither. Data leaves the device only
     to make a feature work, in the cases listed one by one below.
   </p>
 
@@ -28,12 +29,15 @@
     <li>Your advertising identifier (IDFA) is never read, and Kıble shows you no ads.
         (For YouTube's player, see <a href="#youtube">below</a>.)</li>
     <li>Your prayer records, location and settings are not sent to us.</li>
+    <li>The Dua circle never asks for or records who you are.
+        (What it does record is <a href="#circle">below</a>.)</li>
     <li>Your personal data is never sold or transferred to anyone.</li>
   </ul>
 
   <h2>What stays on your phone</h2>
   <p>
-    The following is stored only on your device. Deleting the app deletes all of it.
+    The following is stored on your device; deleting the app deletes it from the device. If iCloud
+    backup is on, the section below says which of it is also copied to your own iCloud account.
   </p>
   <ul>
     <li>Your settings: language, theme, calculation method, school, reminder and sound choices.</li>
@@ -42,13 +46,35 @@
     <li>Your fasting records: the days you fasted and your make-up fast count.</li>
     <li>Your dhikr counts, daily plan, Quran progress and saved hadiths.</li>
     <li>Your favourite mosque and the last nearby mosque search results.</li>
+    <li>Which duas in the Dua circle are yours and which ones you said Ameen to.</li>
     <li>What your widgets show. This is shared on the phone between the app and its widgets.</li>
   </ul>
   <p>
-    We <strong>don't see, back up or restore</strong> these records.
+    We <strong>don't see these records and hold no copy of them, so we cannot restore them.</strong>
   </p>
 
-  <h2>Backups</h2>
+  <h2>iCloud backup</h2>
+  <p>
+    In Kıble 2.2.0 and later, your records are also backed up to your own
+    iCloud account when iCloud is on. The option is on by default; nothing is backed up before the
+    first-launch or “What's new” screen has told you about it.
+  </p>
+  <ul>
+    <li><strong>What is backed up:</strong> your prayer, qada, fasting, dhikr, daily plan and Quran
+        progress records, saved hadiths and cities, favourite mosque, theme, and appearance and
+        calculation preferences; also your choices for the mark-your-prayer and weekly summary
+        notifications and the iftar countdown.</li>
+    <li><strong>What is not:</strong> your location, permissions, prayer reminder, alarm and sound choices,
+        and purchase information.</li>
+    <li><strong>Where it is kept:</strong> encrypted, in iCloud storage that belongs only to you. We
+        cannot see it. Records on iPhones that use the same iCloud account are merged. Apple's iCloud
+        terms and privacy policy apply.</li>
+    <li><strong>Turning it off and deleting it:</strong> tap “iCloud backup” in Settings and
+        choose “Turn off backup”, or “Turn off and delete backup” to delete the iCloud copy too. Deleting the app does not delete the
+        iCloud copy; you can also delete it in your iPhone's iCloud settings.</li>
+  </ul>
+
+  <h2>Backup file</h2>
   <p>
     Export in Settings creates a backup file. It contains your prayer, qada
     and fasting records, dhikr, daily plan and Quran progress, saved hadiths, chosen cities
@@ -77,8 +103,8 @@
   <h2>When data leaves your device</h2>
   <p>
     To be transparent: data leaves your device in the cases below. Each one
-    serves a feature, and none includes your name, email or any account
-    details. Like any internet service, these services can see the IP address
+    serves a feature. iCloud backup and purchases use your own Apple account; none
+    of the others includes your name, email or any account details. Like any internet service, these services can see the IP address
     of the connection.
   </p>
 
@@ -89,7 +115,13 @@
       <th>What is sent</th>
     </tr>
     <tr>
-      <td>When you open the “Nearby” tab. With Kıble Plus, also while the app is
+      <td>While iCloud backup is on (Kıble 2.2.0 and later), when you open or leave the app</td>
+      <td>Apple iCloud, your own account</td>
+      <td>An encrypted copy of the records listed above. It is not sent to us. Subject to Apple's
+          own privacy policy.</td>
+    </tr>
+    <tr>
+      <td>When you open the “Nearby” page. With Kıble Plus, also while the app is
           open, when the saved results for the “Nearby Mosques” widget are out of date.</td>
       <td>Apple Maps search</td>
       <td>A search term (such as “mosque”) and the area around your location.
@@ -102,7 +134,7 @@
       <td>Your location and the search radius (at most 5 km).</td>
     </tr>
     <tr>
-      <td>While the “Nearby” tab draws the walking route to the nearest mosque
+      <td>While the “Nearby” page draws the walking route to the nearest mosque
           or the one you pick</td>
       <td>Apple Maps directions</td>
       <td>Your location and the mosque's coordinates. Subject to Apple's own
@@ -145,6 +177,14 @@
           “Prayer time has begun” text shown on it. Details below.</td>
     </tr>
     <tr>
+      <td>When you open the Dua tab (Kıble 2.2.0 and later), leave a dua or say Ameen</td>
+      <td>The Dua circle's storage (Google Firebase, Europe region)</td>
+      <td>Who and what the dua you leave is for (from ready-made choices), which
+          dua you said Ameen to, the record numbers of your own duas (to refresh their
+          Ameen count) and, as with any connection, your IP address.
+          Details <a href="#circle">below</a>.</td>
+    </tr>
+    <tr>
       <td>When you buy Kıble Plus</td>
       <td>Apple / App Store</td>
       <td>Payment is handled entirely by Apple. We never see your card details.
@@ -180,8 +220,8 @@
   <h2>The Dynamic Island card and the end service</h2>
   <p>
     So that the prayer card can close by itself after the prayer time begins,
-    we use a small server service. It is the only server-side part of the app
-    and is used only if you turn the card on and agree.
+    we use a small server service. It is used only if you turn the card on and
+    agree.
   </p>
   <ul>
     <li><strong>What is sent:</strong> the card's push token (a code Apple
@@ -197,8 +237,39 @@
     <li><strong>Server logs:</strong> Google Cloud access logs may contain IP
         addresses and connection details. These logs follow Google's standard
         retention periods.</li>
-    <li><strong>Turning it off:</strong> switch off Dynamic Island in Settings;
+    <li><strong>Turning it off:</strong> switch off “Dynamic Island and Lock Screen” in Reminders
+        (bell icon; on some iPhones it is called “Countdown on the Lock Screen”);
         nothing new is sent.</li>
+  </ul>
+
+  <h2 id="circle">Dua circle</h2>
+  <p>
+    In the Dua circle, new in Kıble 2.2.0, you choose an intention and other people
+    who use the app say Ameen to it; you say Ameen to theirs. Taking part is
+    optional. If you never open the Dua tab (or the Dua circle row in “What's new”), the app does
+    not connect to the circle.
+  </p>
+  <ul>
+    <li><strong>What is recorded:</strong> who the dua is for (for example “my
+        mother”) and what for (for example “healing”), the day and time it was left,
+        and the number of Ameens. Who and what for are picked from ready-made choices; no
+        text can be written.</li>
+    <li><strong>What is not recorded:</strong> your name, an account, an identifier of
+        your phone, or your location. When you say Ameen, only that dua's count goes up
+        by one; who said it is not kept.</li>
+    <li><strong>Who can see it:</strong> anyone who opens the circle sees the intention
+        and its Ameen count. Nobody sees who left it, and neither can we.</li>
+    <li><strong>How long it is kept:</strong> it is visible in the circle for 7 days, or
+        30 days with Kıble Plus. After that it is no longer shown and is usually deleted
+        within a few days.</li>
+    <li><strong>Deleting it:</strong> open your own dua in the Dua tab and tap “Remove
+        prayer”; it leaves the circle at once. Only a key on your phone knows that the
+        dua is yours. So if you delete the app first, you can't remove the dua early, and
+        we can't tell which one is yours either; it goes away by itself when its time is
+        up.</li>
+    <li><strong>Where it is kept:</strong> on Google's Firebase service, on servers in
+        Belgium. Google may keep your IP address in its connection logs for its own
+        retention periods. Duas in the circle are not part of the iCloud backup.</li>
   </ul>
 
   <h2>Notifications and alarms</h2>
@@ -212,15 +283,18 @@
   <h2>Children</h2>
   <p>
     The app is suitable for all ages and does not knowingly collect personal
-    data from anyone, children included.
+    data from anyone, children included. The Dua circle asks for no name and allows no
+    text either.
   </p>
 
   <h2>Your rights</h2>
   <p>
     Under the GDPR and Turkey's KVKK you have the right to access your data and
-    to ask for it to be corrected or deleted. We keep no record that can be
-    linked to you: the data on your phone is deleted with the app, and the token
-    in the end service leaves the queue when the card closes. For questions and
+    to ask for it to be corrected or deleted. We keep no record linked to your
+    name or an account: the data on your phone is deleted with the app, you can delete the iCloud backup
+    in the app's Settings or your iPhone's iCloud settings, you can remove your intention from
+    the Dua circle in the app before you delete it, and the token in the end service leaves the queue when the card
+    closes. For questions and
     requests, write to the address below.
   </p>
 
